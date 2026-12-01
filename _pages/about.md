@@ -59,7 +59,13 @@ Selected Publications and Preprints
 
 * [Domain Generalizable Continual Learning.](http://arxiv.org/abs/2510.16914) <br> Hongwei Yan, Guanglong Sun, Zhiqi Kang, Yi Zhong, **Liyuan Wang**$^\dagger$. <br> arXiv:2510.16914, Under Review, 2026.
 
-* [Alignment-Gated Cross-View Learning for Reference-Guided Skill Assessment.]() <br> Kanglei Zhou, Weiyi Dong, Chen Xie, **Liyuan Wang**$^\dagger$. <br> AAAI Conference on Artificial Intelligence (AAAI, CCF-A), 2026.
+* [Alignment-Gated Cross-View Learning for Reference-Guided Skill Assessment.]() <br> Kanglei Zhou, Weiyi Dong, Chen Xie, **Liyuan Wang**$^\dagger$. <br> AAAI Conference on Artificial Intelligence (**AAAI**), 2027.
+
+* [Not All Similar Classes Belong Together: Class-Grounded CLIP Experts for General Continual Learning.]() <br> Qi Cheng, Kanglei Zhou, Hongwei Yan, **Liyuan Wang**$^\dagger$. <br> AAAI Conference on Artificial Intelligence (**AAAI**), 2027.
+
+* [TRACE: Continual Learning for Pretrained ECG Foundation Models.]() <br> Wenhao Zhao, Kanglei Zhou, Yuyang Miao, **Liyuan Wang**$^\dagger$. <br> AAAI Conference on Artificial Intelligence (**AAAI**), 2027.
+
+* [Question-guided Audio-visual Calibration and Reasoning for Continual Audio-Visual Question Answering.]() <br> Yijing Sun, Wanrong Ma, Bo Liu, Kanglei Zhou, **Liyuan Wang**$^\dagger$, Kele Xu$^\dagger$. <br> AAAI Conference on Artificial Intelligence (**AAAI**), 2027.
 
 * [Continual Action Quality Assessment via Adaptive Manifold-Aligned Graph Regularization.](https://arxiv.org/abs/2510.06842) <br> Kanglei Zhou, Qingyi Pan, Xingxing Zhang, Hubert PH Shum, Frederick WB Li, Xiaohui Liang, **Liyuan Wang**$^\dagger$. <br> IEEE Transactions on Pattern Analysis and Machine Intelligence (**TPAMI**), 2026.
   
