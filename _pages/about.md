@@ -17,6 +17,7 @@ My email address is changed to *liyuanwang@tsinghua.edu.cn* and *wly19@tsinghua.
 
 Recent News
 ======
+* 2026/12  Four papers are accepted to AAAI 2027.
 * 2026/10  I will serve as a Senior Area Chair at ICML 2027.
 * 2026/10  I received the China Brain-Computer Intelligence Rising Star Award.
 * 2026/10  Our first paper on AI Psychology is posted on arXiv. 
