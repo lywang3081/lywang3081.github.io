@@ -59,6 +59,8 @@ Selected Publications and Preprints
 
 * [Domain Generalizable Continual Learning.](http://arxiv.org/abs/2510.16914) <br> Hongwei Yan, Guanglong Sun, Zhiqi Kang, Yi Zhong, **Liyuan Wang**$^\dagger$. <br> arXiv:2510.16914, Under Review, 2026.
 
+* [Alignment-Gated Cross-View Learning for Reference-Guided Skill Assessment.]() <br> Kanglei Zhou, Weiyi Dong, Chen Xie, **Liyuan Wang**$^\dagger$. <br> AAAI Conference on Artificial Intelligence (AAAI, CCF-A), 2026.
+
 * [Continual Action Quality Assessment via Adaptive Manifold-Aligned Graph Regularization.](https://arxiv.org/abs/2510.06842) <br> Kanglei Zhou, Qingyi Pan, Xingxing Zhang, Hubert PH Shum, Frederick WB Li, Xiaohui Liang, **Liyuan Wang**$^\dagger$. <br> IEEE Transactions on Pattern Analysis and Machine Intelligence (**TPAMI**), 2026.
   
 * [SLCA++: Unleash the Power of Sequential Fine-tuning for Continual Learning with Pre-training.](https://arxiv.org/abs/2408.08295) <br> Gengwei Zhang$^{\ast}$, **Liyuan Wang**$^{\ast}$, Guoliang Kang, Ling Chen, Yunchao Wei. <br> International Journal of Computer Vision (**IJCV**), 2026.
