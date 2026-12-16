@@ -17,6 +17,7 @@ My email address is changed to *liyuanwang@tsinghua.edu.cn* and *wly19@tsinghua.
 
 Recent News
 ======
+* 2026/12  Our brain and cardiovascular foundation models are posted on arXiv. 
 * 2026/12  Our first work on mental world modelling is posted on arXiv. 
 * 2026/12  Four papers are accepted to AAAI 2027.
 * 2026/10  I will serve as a Senior Area Chair at ICML 2027.
