@@ -17,6 +17,7 @@ My email address is changed to *liyuanwang@tsinghua.edu.cn* and *wly19@tsinghua.
 
 Recent News
 ======
+* 2026/12  Our first work on mental world modelling is posted on arXiv. 
 * 2026/12  Four papers are accepted to AAAI 2027.
 * 2026/10  I will serve as a Senior Area Chair at ICML 2027.
 * 2026/10  I received the China Brain-Computer Intelligence Rising Star Award.
@@ -47,6 +48,9 @@ Recent News
 
 Selected Publications and Preprints
 ======
+
+* [A World-modelling Account of Long-term Theory of Mind in Humans and Machines.](https://arxiv.org/html/2612.22006v1) <br> Zhengqi Wang, Hao Liu, Shanshan You, Jinghang Ai, Jiaxuan Zhao, Yixi Chen, Tianyi Cheng, Yujia Zhou, **Liyuan Wang**$^\dagger$. <br> arXiv:2612.22006, 2026.
+
 * [A Drosophila Connectome Prior Enables Adaptable Embodied Control.](https://thu-neuroml.github.io/FlyControl/) <br> Siyu Yu, Kanglei Zhou, Hongwei Yan, Xinyi Wang, Sen Song, Bo Hong, **Liyuan Wang**$^\dagger$. <br> Under Review, 2026.
 
 * [Beyond Belief Nesting: Rethinking Higher-Order Theory of Mind in Large Language Models.](https://arxiv.org/pdf/2610.17777) <br> Shanshan You, Zhengqi Wang, Hao Liu, Yuqin Liu, Ya He, Xin Hao, **Liyuan Wang**$^\dagger$. <br> arXiv:2610.17777, Under Review, 2026.
