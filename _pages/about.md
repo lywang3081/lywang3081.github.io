@@ -49,6 +49,10 @@ Recent News
 Selected Publications and Preprints
 ======
 
+* [A Foundation Model of Visual Brain Activity across Modalities and Species.](https://arxiv.org/html/2612.24909) <br> Dongyang Li, Fan Ye, **Liyuan Wang**$^\dagger$, Xiaoxuan Jia$^\dagger$ <br> arXiv:2612.24909, 2026.
+  
+* [A Scalable Autoregressive Foundation Model for Versatile Cardiovascular Signal Generation.](https://arxiv.org/abs/2612.24164) <br> Zheyu Wang, Yuyang Miao, Haoran Chen, Luyun Fan, Danilo P. Mandic, **Liyuan Wang**$^\dagger$ <br> arXiv:2612.24164, 2026.
+
 * [A World-modelling Account of Long-term Theory of Mind in Humans and Machines.](https://arxiv.org/html/2612.22006v1) <br> Zhengqi Wang, Hao Liu, Shanshan You, Jinghang Ai, Jiaxuan Zhao, Yixi Chen, Tianyi Cheng, Yujia Zhou, **Liyuan Wang**$^\dagger$ <br> arXiv:2612.22006, 2026.
 
 * [Beyond Belief Nesting: Rethinking Higher-Order Theory of Mind in Large Language Models.](https://arxiv.org/pdf/2610.17777) <br> Shanshan You, Zhengqi Wang, Hao Liu, Yuqin Liu, Ya He, Xin Hao, **Liyuan Wang**$^\dagger$ <br> arXiv:2610.17777, Under Review, 2026.
