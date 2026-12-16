@@ -79,7 +79,7 @@ Selected Publications and Preprints
   
 * [Brain-Inspired Spatial Intelligence for Embodied Agents.](https://www.nature.com/articles/s41467-026-74358-5) <br> Shouwei Ruan$^{\ast}$, **Liyuan Wang**$^{\ast}$, Caixin Kang, Qihui Zhu, Songming Liu, Xingxing Wei, Hang Su <br> **Nature Communications**, 2026.
 
-* [CE$^4$L: Continual Ego, Exo, and Ego-Exo Learning.]() <br> Hongwei Yan, Kanglei Zhou, Yuchen Liu, Qingyu Shi, Yi Zhong, **Liyuan Wang**$^{\dagger}$. <br> International Conference on Machine Learning (**ICML**), 2026.
+* [CE$^4$L: Continual Ego, Exo, and Ego-Exo Learning.]() <br> Hongwei Yan, Kanglei Zhou, Yuchen Liu, Qingyu Shi, Yi Zhong, **Liyuan Wang**$^{\dagger}$ <br> International Conference on Machine Learning (**ICML**), 2026.
 
 * [MePo: Meta Post-Refinement for Rehearsal-Free General Continual Learning.](https://arxiv.org/pdf/2602.07940) <br> Guanglong Sun, Hongwei Yan, **Liyuan Wang**$^{\dagger}$, Zhiqi Kang, Shuang Cui, Hang Su, Jun Zhu, Yi Zhong$^{\dagger}$ <br> International Conference on Machine Learning (**ICML**), 2026.
 
