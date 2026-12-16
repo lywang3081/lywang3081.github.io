@@ -51,15 +51,13 @@ Selected Publications and Preprints
 
 * [A World-modelling Account of Long-term Theory of Mind in Humans and Machines.](https://arxiv.org/html/2612.22006v1) <br> Zhengqi Wang, Hao Liu, Shanshan You, Jinghang Ai, Jiaxuan Zhao, Yixi Chen, Tianyi Cheng, Yujia Zhou, **Liyuan Wang**$^\dagger$. <br> arXiv:2612.22006, 2026.
 
-* [A Drosophila Connectome Prior Enables Adaptable Embodied Control.](https://thu-neuroml.github.io/FlyControl/) <br> Siyu Yu, Kanglei Zhou, Hongwei Yan, Xinyi Wang, Sen Song, Bo Hong, **Liyuan Wang**$^\dagger$. <br> Under Review, 2026.
-
 * [Beyond Belief Nesting: Rethinking Higher-Order Theory of Mind in Large Language Models.](https://arxiv.org/pdf/2610.17777) <br> Shanshan You, Zhengqi Wang, Hao Liu, Yuqin Liu, Ya He, Xin Hao, **Liyuan Wang**$^\dagger$. <br> arXiv:2610.17777, Under Review, 2026.
+
+* [A Drosophila Connectome Prior Enables Adaptable Embodied Control.](https://thu-neuroml.github.io/FlyControl/) <br> Siyu Yu, Kanglei Zhou, Hongwei Yan, Xinyi Wang, Sen Song, Bo Hong, **Liyuan Wang**$^\dagger$. <br> Under Review, 2026.
 
 * [Brain-inspired Hierarchical Modularity for General Continual Learning.](https://arxiv.org/abs/2609.25146) <br> Hongwei Yan, Kanglei Zhou, Qi Cheng, Weiyi Dong, Chunyan Lan, Jun Zhou, Guanglong Sun, Qian Li, Yi Zhong, **Liyuan Wang**$^\dagger$. <br> arXiv:2609.25146, Under Review, 2026.
 
 * [Steering Topology Distributions for Unified Generative Design of Architected Metamaterials.](https://www.researchsquare.com/article/rs-10141322/v1.pdf) <br> Haolin Li, Yuyang Miao, Menglei Li, Jinshuai Bai, **Liyuan Wang**$^\dagger$, Xin Liu, Bo Gao, Zahra Sharif Khodaei, Jiantao Liu, Danilo Mandic, M. H. Aliabadi, Weiqiu Chen$^\dagger$. <br> arXiv:2607.24777, Under Review, 2026.
-
-* [ProCA: Progressive Contrastive Alignment for Robust EEG Visual Decoding.](https://arxiv.org/abs/2609.05094) <br> Kanglei Zhou, Chunyan Lan, Dongyang Li, Jun Zhu, **Liyuan Wang**$^\dagger$. <br> arXiv:2609.05094, Under Review, 2026.
 
 * [Domain Generalizable Continual Learning.](http://arxiv.org/abs/2510.16914) <br> Hongwei Yan, Guanglong Sun, Zhiqi Kang, Yi Zhong, **Liyuan Wang**$^\dagger$. <br> arXiv:2510.16914, Under Review, 2026.
 
